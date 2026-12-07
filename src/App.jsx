@@ -8,6 +8,8 @@ import Timeline from "./Component/Timeline";
 import CombinedProjects from "./Component/CombinedProjects";
 import Skills from "./Component/Skills";
 import "./App.css";
+import "./theme.css";
+import { useMotion } from "./hooks/useMotion";
 
 const SECTIONS = [
   { id: 'home', label: null },
@@ -137,13 +139,27 @@ function Navigation() {
   );
 }
 
+// 오른쪽 가장자리에 붙는 플래너 인덱스 탭
+function IndexTabs() {
+  const { activeSection } = useSelector((state) => state.ui);
+  return (
+    <nav className="index-tabs" aria-label="섹션 바로가기">
+      {SECTIONS.map(({ id, label }) => (
+        <a key={id} href={`#${id}`} className={activeSection === id ? 'active' : ''}>
+          {label || 'Cover'}
+        </a>
+      ))}
+    </nav>
+  );
+}
+
 function Footer() {
   return (
     <footer>
       <div className="footer-content">
         <div className="footer-info">
-          <p className="footer-name">© 2025 Kim Su-lim</p>
-          <p className="footer-desc">개발을 알고, 기획을 사랑하는 PM</p>
+          <p className="footer-name">© 2026 Kim Su-lim</p>
+          <p className="footer-desc">근거로 설득하는 서비스 기획자</p>
           <p className="footer-email">joy06270@naver.com</p>
         </div>
         <div className="footer-links">
@@ -168,6 +184,7 @@ function AppContent() {
   const { mode } = useSelector((state) => state.theme);
 
   useVisitor();
+  useMotion();
 
   useEffect(() => {
     document.body.setAttribute('data-theme', mode);
@@ -175,7 +192,9 @@ function AppContent() {
 
   return (
       <div className={`app ${mode}`}>
+        <div className="scroll-progress" aria-hidden="true" />
         <Navigation />
+        <IndexTabs />
 
         <main>
           <section id="home" className="page-section section-home">

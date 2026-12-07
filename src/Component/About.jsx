@@ -40,7 +40,7 @@ export function About() {
           <header className="page-header">
             <h1>About Me</h1>
             <p className="page-subtitle">
-              개발을 알고, 기획을 사랑하는 PM
+              근거로 설득하는 서비스 기획자
             </p>
           </header>
 
@@ -57,14 +57,14 @@ export function About() {
                   안녕하세요, <strong>개발자로 시작해 기획자로 성장한 김수림</strong>입니다.
                 </p>
                 <p>
-                  컴퓨터공학을 전공하며 Java, Spring Boot, Figma 등 다양한 기술 스택을 다뤄왔습니다.
-                  하지만 프로젝트를 이끌면서 <em>'왜 이 기능이 필요한가'</em>, <em>'사용자에게 어떤 가치를 줄 수 있는가'</em>를
-                  고민하는 것이 더 맞는다는 걸 알게 됐습니다.
+                  컴퓨터공학을 전공하며 Java·Spring Boot로 백엔드를 개발했습니다.
+                  그런데 무한주차를 기획하며 <em>'이 기능이 왜 필요한가'</em>를 먼저 묻는 일이 더 재미있다는 걸 알게 됐고,
+                  구름톤 유니브 기획 파트에서 본격적으로 서비스 기획을 배웠습니다.
                 </p>
                 <p>
-                  당근은 중고거래와 부동산까지 일상적으로 사용하는 유저로서,
-                  서비스를 쓰는 사람의 시선으로 문제를 바라보는 게 자연스럽습니다.
-                  기술을 이해하면서도 사용자와 비즈니스 관점에서 생각할 수 있는 것이 저의 강점입니다.
+                  카페에서 4년 넘게 일하며 사용자의 불편을 가까이서 봐 왔습니다.
+                  기술을 이해하면서도 쓰는 사람의 시선으로 문제를 바라볼 수 있는 것이 저의 강점입니다.
+                  {' '}<strong>여러 직군과 같은 언어로 이야기하며 사용자를 위한 서비스를 만들고 싶습니다.</strong>
                 </p>
               </div>
 
@@ -115,11 +115,7 @@ export function About() {
                   </svg>
                 </div>
                 <h3>문제 중심 사고</h3>
-                <p>
-                  기능을 만들기 전에 항상 "왜 이 기능이 필요한가"를 먼저 묻습니다.
-                  현장 관찰과 데이터를 통해 진짜 문제를 정의하고,
-                  가설을 세운 뒤 검증하는 과정을 반복합니다.
-                </p>
+                <p>기능보다 "왜 필요한가"를 먼저 묻습니다.</p>
                </div>
 
 
@@ -133,10 +129,7 @@ export function About() {
                   </svg>
                 </div>
                 <h3>사용자 중심</h3>
-                <p>
-                  기술은 수단이며, 진짜 목표는 사용자에게 실질적인 가치를 전달하는 것입니다.
-                  4년간의 카페 경험으로 현장에서 유저를 이해하는 시각을 키웠습니다.
-                </p>
+                <p>카페 4년, 쓰는 사람의 불편을 먼저 봅니다.</p>
               </div>
 
               <div className="value-card">
@@ -147,11 +140,67 @@ export function About() {
                     <path d="M2 12l10 5 10-5"/>
                   </svg>
                 </div>
-                <h3>데이터 기반 의사결정</h3>
+                <h3>근거로 결정</h3>
+                <p>의견이 갈리면 테스트 결과로 정합니다.</p>
+              </div>
+            </div>
+          </section>
+
+          {/* Why Me Section */}
+          <section
+              ref={whyMeRef}
+              id="whyMe"
+              className={`about-section ${visibleSections.whyMe ? 'visible' : ''}`}
+          >
+            <h2>함께 일하는 방식</h2>
+            <p className="why-lead">
+              팀장과 기획을 맡으며 생긴 습관입니다. 모두 실제 프로젝트에서 있었던 일입니다.
+            </p>
+            <div className="why-me-grid">
+              <div className="why-card">
+                <span className="why-number">01</span>
+                <span className="why-where">무한주차</span>
+                <h3>의견이 갈리면 테스트 결과로 설득합니다</h3>
                 <p>
-                  감이 아닌 데이터로 문제를 정의하고, 지표로 결과를 검증합니다.
-                  ERD 설계부터 SQL 분석까지, 데이터 구조를 이해하는 기획자입니다.
+                  팀원들은 데이터를 다루기 쉬운 2구역 촬영을 원했습니다. 저는 화질이 떨어져 인식 오류가
+                  늘 것이라 보고 카메라 3대로 3구역을 나누자고 제안했습니다. 카메라 둘 자리는 옥상·창문·계단 쪽을
+                  직접 찾아왔고, <strong>테스트에서 인식률이 오르자 팀원들도 동의했습니다.</strong>
                 </p>
+                <p className="why-result">정확도 98% · 학과 최우수상 · 교내 경진대회 우수상</p>
+              </div>
+
+              <div className="why-card">
+                <span className="why-number">02</span>
+                <span className="why-where">Farm2you · 6인</span>
+                <h3>팀원 수준에 맞춰 일을 나눕니다</h3>
+                <p>
+                  프로젝트가 처음인 1학년과 경험자가 섞인 팀이었습니다. 기능을 난이도별로 나눠 맡기고,
+                  {' '}<strong>"모두 한 가지씩 새 기술에 도전한다"</strong>는 원칙을 세웠습니다.
+                  기획서·Figma 프로토타입·API 명세서를 직접 써서 개발팀과 기획 의도를 맞췄습니다.
+                </p>
+                <p className="why-result">팀 대표 발표</p>
+              </div>
+
+              <div className="why-card">
+                <span className="why-number">03</span>
+                <span className="why-where">iCatch · 팀장</span>
+                <h3>소통이 어긋나면 방식을 바꿉니다</h3>
+                <p>
+                  채팅으로 API 연결 방식을 설명하다 서로 다른 이야기를 하는 일이 생겼습니다.
+                  그 뒤로는 간단한 문제가 아니면 화면 공유 통화나 대면 회의로 바꿨고,
+                  {' '}<strong>누가 어떤 기능을 고쳤는지 노션에 기록하자 오류 원인을 찾는 시간도 줄었습니다.</strong>
+                </p>
+              </div>
+
+              <div className="why-card">
+                <span className="why-number">04</span>
+                <span className="why-where">iCatch · 팀장</span>
+                <h3>범위와 우선순위는 한 명씩 확인하고 정합니다</h3>
+                <p>
+                  필수 기능과 부가 기능을 나눈 뒤 AI·백엔드·IoT 담당자와 한 명씩 이야기하며 구현 가능 여부를 확인했습니다.
+                  제스처 오작동이 반복되자 <strong>보호자가 앱을 믿지 못하게 되는 문제</strong>로 보고 우선순위를 올렸습니다.
+                </p>
+                <p className="why-result">배포 기준 설계: mAP@0.5 85% 이상 · 1,000회 반복 시 오류 10% 이내</p>
               </div>
             </div>
           </section>
@@ -201,71 +250,6 @@ export function About() {
                   </li>
                 </ul>
               </div>
-            </div>
-          </section>
-
-          {/* Why Me Section */}
-          <section
-              ref={whyMeRef}
-              id="whyMe"
-              className={`about-section ${visibleSections.whyMe ? 'visible' : ''}`}
-          >
-            <h2>Why Me?</h2>
-            <div className="why-me-grid">
-              <div className="why-card">
-                <span className="why-number">01</span>
-                <h3>데이터 구조를 이해하는 기획자</h3>
-                <p>
-                  4개 프로젝트 모두 DB 설계(ERD, 테이블 관계·PK·타입)를 직접 담당했습니다.
-                  SQL 쿼리 작성과 ADSP 자격증 준비를 통해 데이터를 기획에 연결하는 역량을 키우고 있습니다.
-                  <strong>테이블 구조를 이해하는 기획자</strong>로서 개발팀과 데이터 기반으로 소통할 수 있습니다.
-                </p>
-              </div>
-
-              <div className="why-card">
-                <span className="why-number">02</span>
-                <h3>B2C 양면 시장 기획 경험</h3>
-                <p>
-                  Farm2you(생산자-소비자)와 iCatch(독거노인·반려동물 보호자)에서
-                  두 사용자군의 니즈를 동시에 분석하고 기능 구조를 설계한 경험이 있습니다.
-                  <strong>로컬 커머스의 판매자-구매자 연결 구조</strong>와 동일한 양면 시장을 직접 기획해본 기획자입니다.
-                </p>
-              </div>
-
-              <div className="why-card">
-                <span className="why-number">03</span>
-                <h3>현장에서 배운 유저 공감력</h3>
-                <p>
-                  4년간 카페 파트타임을 하며 수백 명의 고객을 응대하고 그들의 니즈를 파악하는 법을 배웠습니다.
-                  <strong>서비스를 쓰는 사람의 시선으로 문제를 바라보는 것</strong>이 자연스러운 기획자입니다.
-                </p>
-              </div>
-            </div>
-          </section>
-
-          {/* Personal Story */}
-          <section className="about-section story-section">
-            <h2>기획자가 된 계기</h2>
-            <div className="story-content">
-              <p>
-                처음에는 백엔드 개발자가 되고 싶었습니다. Java와 Spring Boot로 API를 만들고,
-                DB를 설계하는 일이 좋았습니다.
-              </p>
-              <p>
-                그런데 프로젝트를 이끌면서 생각이 바뀌었습니다.
-                스마트 주차 시스템을 기획할 때, <strong>"이 기능이 왜 필요한가"</strong>를 가장 먼저 고민한 사람이 저였고,
-                그 질문이 프로젝트의 방향을 결정했습니다.
-              </p>
-              <p>
-                개발보다 그 방향을 결정하는 일이 더 재미있었습니다.
-                그때부터 기획자로서의 길을 명확히 정하게 됐고,
-                구름톤 유니브 기획 파트에 들어가 본격적으로 서비스 기획을 배웠습니다.
-              </p>
-              <p>
-                개발을 알기 때문에 실현 가능한 기획을 할 수 있고,
-                유저를 알기 때문에 필요한 기획을 할 수 있습니다.
-                그것이 저의 강점입니다.
-              </p>
             </div>
           </section>
         </div>

@@ -198,13 +198,13 @@ const PROJECTS_DATA = [
 ];
 
 const SKILLS_DATA = [
-  { id: 1, category: "데이터 & 분석", items: ["SQL", "Python (pandas, matplotlib, Seaborn)", "ERD 설계 (draw.io, ERDCloud)", "ADSP 준비 중"], proficiency: 72 },
-  { id: 2, category: "서비스 기획", items: ["서비스 기획서 작성", "Figma 프로토타입", "API 명세서 작성", "사용자 플로우 설계"], proficiency: 80 },
-  { id: 3, category: "Backend", items: ["Java", "Spring Boot", "JPA / Hibernate", "REST API 설계"], proficiency: 78 },
-  { id: 4, category: "Frontend", items: ["React", "Redux Toolkit", "HTML/CSS", "JavaScript"], proficiency: 40 },
-  { id: 5, category: "Database", items: ["MySQL", "Oracle", "MongoDB", "ERD 설계"], proficiency: 75 },
-  { id: 6, category: "DevOps & Tools", items: ["Git/GitHub", "Docker", "AWS (EC2, RDS)", "Linux"], proficiency: 60 },
-  { id: 7, category: "협업 도구", items: ["Notion", "Figma", "Slack", "draw.io"], proficiency: 90 },
+  { id: 1, category: "서비스 기획", items: ["서비스 기획서", "유저 플로우", "Figma 프로토타입", "API 명세서", "MVP 범위 설정"], note: "Farm2you·GrowMe 기획서와 유저 플로우를 직접 작성" },
+  { id: 2, category: "협업 도구", items: ["Notion", "Figma", "Slack", "draw.io"], note: "Notion으로 팀 일정·회의록·기획 문서 관리" },
+  { id: 3, category: "데이터 & 분석", items: ["SQL", "Python (pandas, matplotlib, Seaborn)", "ERD 설계", "ADsP 취득 (2026.06)"], note: "데이터 구조를 이해하고 숫자로 근거를 찾는 연습 중" },
+  { id: 4, category: "Backend", items: ["Java", "Spring Boot", "JPA", "REST API"], note: "iCatch 백엔드 개발 · DB 설계 담당" },
+  { id: 5, category: "Database", items: ["MySQL", "Oracle", "MongoDB"] },
+  { id: 6, category: "Frontend", items: ["React", "Redux Toolkit", "HTML/CSS", "JavaScript"], note: "GrowMe 해커톤에서 화면 직접 구현" },
+  { id: 7, category: "DevOps & Tools", items: ["Git/GitHub", "Docker", "AWS (EC2, RDS)", "Linux"] },
 ];
 
 const TIMELINE_DATA = [
@@ -215,8 +215,9 @@ const TIMELINE_DATA = [
     description: "카카오·구름 주최 기획 스터디, Farm2you·GrowMe 프로젝트 개발",
     details: [
       "매주 강의 수강 및 스터디 진행",
-      "Farm2you — 농산물 직거래 플랫폼 기획 파트 리드",
-      "GrowMe — 자기성장 멘탈헬스 앱 기획 + 프론트엔드 담당 (해커톤)",
+      "역기획 케이스 스터디로 서비스 맵 정리",
+      "Farm2you — 팀장: 1학년·경험자 혼합 팀에 난이도별 역할 분배, 팀 대표 발표",
+      "GrowMe — 팀장: AI 상담 기능 기획, 프론트엔드 공백 시 화면 구현까지 담당 (해커톤)",
     ],
     type: "activity",
   },
@@ -224,22 +225,23 @@ const TIMELINE_DATA = [
     id: 2,
     date: "2025.03 – 2025.6",
     title: "iCatch — AI CCTV 케어 플랫폼",
-    description: "졸업 프로젝트 팀장으로 B2C 양면 케어 서비스 기획 및 개발",
+    description: "졸업 프로젝트 팀장으로, 손 제스처로 보호자와 소통하는 AI CCTV 케어 서비스 기획 및 개발",
     details: [
-      "독거노인·반려동물 보호자 두 사용자군 니즈 동시 분석",
-      "DB 설계 주도 (ERD, 테이블 관계·PK·타입)",
-      "IoT 응답 시간 실시간 모니터링 기능 구현",
+      "AI·백엔드·IoT 담당자와 1:1로 구현 가능 여부를 확인해 기능 범위 확정",
+      "AI 성능 시험 기준 설계 (mAP@0.5 85% 이상, 오류 10% 이내)",
+      "채팅 → 화면 공유·대면 회의로 소통 방식 개선, 수정 이력 노션 기록",
     ],
     type: "project",
   },
   {
     id: 3,
     date: "2024.11 – 2024.12",
-    title: "스마트 주차 안내 시스템 — 최우수상·우수상",
+    title: "무한주차 — 최우수상·우수상",
     description: "현장 관찰로 문제를 발견하고, YOLO AI로 해결한 P-학기제 프로젝트",
     details: [
       "교내 주차 문제 현장 관찰 → 아이디어 제안 → 서비스 기획",
-      "폭설 변수 발생 시 방수 케이스 제작 + AI 재학습으로 4주 내 완성",
+      "2구역을 원하던 팀원들을 3구역 분할 테스트 결과로 설득",
+      "폭설 변수에 하우징 설치 + 눈 사진 재학습, 정확도 98%",
       "P-학기제 최우수상 · 학생경진대회 우수상 수상",
     ],
     type: "project",
@@ -267,6 +269,7 @@ const TIMELINE_DATA = [
     description: "4년 이상 고객 응대 경험으로 실제 유저 공감력 형성",
     details: [
       "고객 응대 및 운영 경험 4년 이상",
+      "조 사이 품절 정보 공백 → 공유 단톡방 제안·채택",
       "신규 직원 트레이닝 담당",
     ],
     type: "activity",
