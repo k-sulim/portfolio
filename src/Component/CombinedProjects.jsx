@@ -208,16 +208,16 @@ export default function CombinedProjects() {
               <div className="cp-label">앱 스크린샷</div>
               <h3>보호자 앱 화면</h3>
             </div>
-            <div className="cp-gallery">
-              <img src={`${PUB}/images/icatch1.webp`} alt="시작 화면" />
-              <img src={`${PUB}/images/icatch2.webp`} alt="실시간 영상 화면" />
-              <img src={`${PUB}/images/icatch3.webp`} alt="알림 목록" />
-              <img src={`${PUB}/images/icatch4.webp`} alt="등록된 카메라 목록" />
-              <img src={`${PUB}/images/icatch5.webp`} alt="카메라 연결 QR" />
-              <img src={`${PUB}/images/icatch6.webp`} alt="알림 구역 지정" />
-              <img src={`${PUB}/images/icatch7.webp`} alt="제스처 등록" />
-              <img src={`${PUB}/images/icatch8.webp`} alt="감지 영상 앨범" />
-              <img src={`${PUB}/images/icatch9.webp`} alt="활동 로그 타임라인" />
+            <div className="cp-gallery" onClick={openLightbox}>
+              <figure className="cp-shot"><img src={`${PUB}/images/icatch1.webp`} alt="시작 화면" /><figcaption>시작 화면</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/icatch2.webp`} alt="실시간 영상 화면" /><figcaption>실시간 영상 화면</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/icatch3.webp`} alt="알림 목록" /><figcaption>알림 목록</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/icatch4.webp`} alt="등록된 카메라 목록" /><figcaption>등록된 카메라 목록</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/icatch5.webp`} alt="카메라 연결 QR" /><figcaption>카메라 연결 QR</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/icatch6.webp`} alt="알림 구역 지정" /><figcaption>알림 구역 지정</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/icatch7.webp`} alt="제스처 등록" /><figcaption>제스처 등록</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/icatch8.webp`} alt="감지 영상 앨범" /><figcaption>감지 영상 앨범</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/icatch9.webp`} alt="활동 로그 타임라인" /><figcaption>활동 로그 타임라인</figcaption></figure>
             </div>
           </div>
         </div>
@@ -260,11 +260,11 @@ export default function CombinedProjects() {
               <h3>관리자 웹 화면</h3>
             </div>
             <div className="cp-web-gallery" onClick={openLightbox}>
-              <img src={`${PUB}/images/icatch10.webp`} alt="AI 모델 학습 화면" />
-              <img src={`${PUB}/images/icatch11.webp`} alt="성능 평가 그래프" />
-              <img src={`${PUB}/images/icatch12.webp`} alt="학습 데이터 관리" />
-              <img src={`${PUB}/images/icatch13.webp`} alt="관리자 화면 4" />
-              <img src={`${PUB}/images/icatch14.webp`} alt="관리자 화면 5" />
+              <figure className="cp-shot"><img src={`${PUB}/images/icatch10.webp`} alt="AI 모델 학습 화면" /><figcaption>AI 모델 학습 화면</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/icatch11.webp`} alt="성능 평가 그래프" /><figcaption>성능 평가 그래프</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/icatch12.webp`} alt="학습 데이터 관리" /><figcaption>학습 데이터 관리</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/icatch13.webp`} alt="관리자 화면 4" /><figcaption>관리자 화면 4</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/icatch14.webp`} alt="관리자 화면 5" /><figcaption>관리자 화면 5</figcaption></figure>
             </div>
           </div>
         </div>
@@ -486,12 +486,12 @@ export default function CombinedProjects() {
               <h3>서비스 화면</h3>
             </div>
             <div className="cp-gallery" onClick={openLightbox}>
-              <img src={`${PUB}/images/parking1.png`} alt="구역별 주차 현황 지도" />
-              <img src={`${PUB}/images/parking3.png`} alt="무인 파킹 앱 요금 안내" />
-              <img src={`${PUB}/images/parking4.png`} alt="주차 공간 모니터링 웹 대시보드" />
-              <img src={`${PUB}/images/parking5.png`} alt="통계 및 분석 대시보드" />
-              <img src={`${PUB}/images/parking6.png`} alt="관리자 대시보드 메인" />
-              <img src={`${PUB}/images/parking7.png`} alt="IoT 트래픽 모니터링" />
+              <figure className="cp-shot"><img src={`${PUB}/images/parking1.png`} alt="구역별 주차 현황 지도" /><figcaption>구역별 주차 현황 지도</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/parking3.png`} alt="무인 파킹 앱 요금 안내" /><figcaption>무인 파킹 앱 요금 안내</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/parking4.png`} alt="주차 공간 모니터링 웹 대시보드" /><figcaption>주차 공간 모니터링 웹 대시보드</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/parking5.png`} alt="통계 및 분석 대시보드" /><figcaption>통계 및 분석 대시보드</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/parking6.png`} alt="관리자 대시보드 메인" /><figcaption>관리자 대시보드 메인</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/parking7.png`} alt="IoT 트래픽 모니터링" /><figcaption>IoT 트래픽 모니터링</figcaption></figure>
             </div>
           </div>
         </div>
@@ -663,11 +663,11 @@ export default function CombinedProjects() {
               <h3>서비스 화면</h3>
             </div>
             <div className="cp-gallery" onClick={openLightbox}>
-              <img src={`${PUB}/images/farm2you.webp`}  alt="메인 화면" />
-              <img src={`${PUB}/images/farm2you1.webp`} alt="상품 상세 화면" />
-              <img src={`${PUB}/images/farm2you2.webp`} alt="농장 리스트 화면" />
-              <img src={`${PUB}/images/farm2you3.webp`} alt="상품 등록 화면" />
-              <img src={`${PUB}/images/farm2you4.webp`} alt="내 농작물 수정·삭제 화면" />
+              <figure className="cp-shot"><img src={`${PUB}/images/farm2you.webp`} alt="메인 화면" /><figcaption>메인 화면</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/farm2you1.webp`} alt="상품 상세 화면" /><figcaption>상품 상세 화면</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/farm2you2.webp`} alt="농장 리스트 화면" /><figcaption>농장 리스트 화면</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/farm2you3.webp`} alt="상품 등록 화면" /><figcaption>상품 등록 화면</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/farm2you4.webp`} alt="내 농작물 수정·삭제 화면" /><figcaption>내 농작물 수정·삭제 화면</figcaption></figure>
             </div>
           </div>
         </div>
@@ -981,14 +981,14 @@ export default function CombinedProjects() {
               <h3>앱 화면</h3>
             </div>
             <div className="cp-gallery" onClick={openLightbox}>
-              <img src={`${PUB}/images/growme.webp`}  alt="메인 화면" />
-              <img src={`${PUB}/images/growme1.webp`} alt="그루와 채팅 화면" />
-              <img src={`${PUB}/images/growme2.webp`} alt="일일 미션 답변 화면" />
-              <img src={`${PUB}/images/growme3.webp`} alt="전문가 상담 연결 화면" />
-              <img src={`${PUB}/images/growme4.webp`} alt="성장 완료 홈 화면" />
-              <img src={`${PUB}/images/growme5.webp`} alt="일일 미션 선택 화면" />
-              <img src={`${PUB}/images/growme6.webp`} alt="일일 미션 답변 화면 2" />
-              <img src={`${PUB}/images/growme7.webp`} alt="커뮤니티 게시글 화면" />
+              <figure className="cp-shot"><img src={`${PUB}/images/growme.webp`} alt="메인 화면" /><figcaption>메인 화면</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/growme1.webp`} alt="그루와 채팅 화면" /><figcaption>그루와 채팅 화면</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/growme2.webp`} alt="일일 미션 답변 화면" /><figcaption>일일 미션 답변 화면</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/growme3.webp`} alt="전문가 상담 연결 화면" /><figcaption>전문가 상담 연결 화면</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/growme4.webp`} alt="성장 완료 홈 화면" /><figcaption>성장 완료 홈 화면</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/growme5.webp`} alt="일일 미션 선택 화면" /><figcaption>일일 미션 선택 화면</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/growme6.webp`} alt="일일 미션 답변 화면 2" /><figcaption>일일 미션 답변 화면 2</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/growme7.webp`} alt="커뮤니티 게시글 화면" /><figcaption>커뮤니티 게시글 화면</figcaption></figure>
             </div>
           </div>
         </div>

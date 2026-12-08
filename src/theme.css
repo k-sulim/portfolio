@@ -509,3 +509,44 @@ main p, main li, main dd { font-weight: 450; }
 .skill-note { font-size: 15px !important; font-weight: 500; line-height: 1.6 !important; }
 .pl-decision b, .pl-criteria b { font-size: 15px !important; font-weight: 800 !important; margin-right: 6px; }
 .intro-greeting { font-size: 20px !important; font-weight: 600; }
+
+/* ── 그림과 글을 한 화면에: 프로젝트 레이아웃 압축 ─────────────── */
+.cs-band > .cs-wrap { padding-top: clamp(32px, 4vw, 56px) !important; padding-bottom: clamp(32px, 4vw, 56px) !important; }
+.cp-section-head { margin-bottom: 24px !important; }
+
+/* 핵심 기능: 세로로 길게 3줄 → 그림 위·설명 아래 3칸 카드 */
+.cp-frows { display: grid !important; grid-template-columns: repeat(3, 1fr); gap: 24px; padding-bottom: 0 !important; }
+.cp-frow {
+  display: flex !important; flex-direction: column; gap: 18px; padding: 22px !important; border: 1.5px solid var(--ink) !important;
+  border-radius: 12px; background: var(--paper-2); box-shadow: 4px 4px 0 var(--ink);
+}
+.cp-frow .cp-fimg { order: 0 !important; aspect-ratio: auto !important; height: clamp(260px, 30vw, 380px); }
+.cp-frow .cp-fimg img { height: 100%; width: auto; max-width: 100%; margin: 0 auto; }
+.cp-frow h4 { font-size: 19px !important; margin-bottom: 8px !important; }
+.cp-frow p { font-size: 15.5px !important; }
+
+/* 스크린샷: 각 화면 아래에 무슨 화면인지 캡션 */
+.cp-shot { margin: 0; flex-shrink: 0; scroll-snap-align: start; display: flex; flex-direction: column; align-items: center; gap: 10px; cursor: zoom-in; }
+.cp-shot figcaption { font-size: 14px; font-weight: 600; color: var(--ink-2); text-align: center; line-height: 1.4; }
+.cp-shot figcaption::before { content: '▸ '; color: var(--pen); }
+.cp-gallery { gap: 20px !important; }
+.cp-gallery .cp-shot img { height: clamp(280px, 26vw, 360px); width: auto; display: block; border-radius: 14px; object-fit: contain; }
+.cp-web-gallery { gap: 20px !important; padding-bottom: 0 !important; }
+.cp-web-gallery .cp-shot img { width: 100%; aspect-ratio: 16 / 10; object-fit: contain; display: block; }
+
+@media (max-width: 900px) {
+  .cp-frows { grid-template-columns: 1fr; }
+  .cp-frow .cp-fimg { height: 320px; }
+  .cp-web-gallery { grid-template-columns: repeat(2, 1fr) !important; }
+}
+
+/* 수상 카드: 큰 빈 상자 → 한 줄 3칸 */
+.cp-award-row { display: grid !important; grid-template-columns: repeat(3, 1fr) !important; gap: 20px !important; margin-top: 28px; }
+.cp-award-card { padding: 18px 22px !important; display: grid !important; grid-template-columns: auto 1fr; column-gap: 14px; align-items: center; text-align: left !important; min-height: 0 !important; }
+.cp-award-card .trophy { font-size: 28px !important; margin: 0 !important; grid-row: span 2; }
+.cp-award-title { margin-bottom: 2px !important; }
+/* 첫 소개 그림: 글 높이에 맞게 */
+.cp-hero-cols { align-items: center !important; }
+.cp-hero-landscape { max-height: 470px; }
+.cp-hero-landscape img { max-height: 470px; width: auto !important; margin: 0 auto; display: block; }
+@media (max-width: 900px) { .cp-award-row { grid-template-columns: 1fr !important; } }
