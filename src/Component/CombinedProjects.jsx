@@ -263,8 +263,8 @@ export default function CombinedProjects() {
               <figure className="cp-shot"><img src={`${PUB}/images/icatch10.webp`} alt="AI 모델 학습 화면" /><figcaption>AI 모델 학습 화면</figcaption></figure>
               <figure className="cp-shot"><img src={`${PUB}/images/icatch11.webp`} alt="성능 평가 그래프" /><figcaption>성능 평가 그래프</figcaption></figure>
               <figure className="cp-shot"><img src={`${PUB}/images/icatch12.webp`} alt="학습 데이터 관리" /><figcaption>학습 데이터 관리</figcaption></figure>
-              <figure className="cp-shot"><img src={`${PUB}/images/icatch13.webp`} alt="관리자 화면 4" /><figcaption>관리자 화면 4</figcaption></figure>
-              <figure className="cp-shot"><img src={`${PUB}/images/icatch14.webp`} alt="관리자 화면 5" /><figcaption>관리자 화면 5</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/icatch13.webp`} alt="사용자 관리" /><figcaption>사용자 관리</figcaption></figure>
+              <figure className="cp-shot"><img src={`${PUB}/images/icatch14.webp`} alt="디바이스 모니터링" /><figcaption>디바이스 모니터링</figcaption></figure>
             </div>
           </div>
         </div>
@@ -787,8 +787,8 @@ export default function CombinedProjects() {
             <div className="cp-proj-num">PROJECT 04</div>
             <div className="cp-proj-overline">자기성장 멘탈헬스 앱 · 구름톤 유니브 해커톤</div>
             <h2>
-              프론트 담당이 빠진 해커톤,<br />
-              <em>기획자가 화면을 만들었습니다</em>
+              48시간 해커톤,<br />
+              <em>플로우 표 한 장</em>으로 끝까지 완성
             </h2>
             <div className="cp-proj-meta">
               <span className="cp-tag blue">팀장 · 기획 · 프론트엔드 (돌발 겸임)</span>
@@ -809,7 +809,7 @@ export default function CombinedProjects() {
                   <div><dt>핵심</dt><dd>AI 상담사 '그루' · 위험 상황 대응 플로우</dd></div>
                   <div><dt>역할</dt><dd>팀장 · 서비스 기획 · 사용자 플로우 설계</dd></div>
                   <div><dt>이슈</dt><dd>해커톤 2일 차 프론트엔드 담당자 이탈</dd></div>
-                  <div><dt>대응</dt><dd>기획 문서로 React 화면 직접 구현 → 발표 완료</dd></div>
+                  <div><dt>대응</dt><dd>미리 쓴 플로우 표를 가이드로 화면 완성 → 발표 완료</dd></div>
                 </dl>
                 <div className="cp-prob-list">
                   <div className="cp-prob-item">
