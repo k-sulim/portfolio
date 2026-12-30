@@ -791,10 +791,10 @@ export default function CombinedProjects() {
               <em>플로우 표 한 장</em>으로 끝까지 완성
             </h2>
             <div className="cp-proj-meta">
-              <span className="cp-tag blue">팀장 · 아이디어 기획 · 프로토타입</span>
+              <span className="cp-tag blue">팀장 · 기획 · 프론트엔드 (돌발 겸임)</span>
               <span className="cp-tag">5인 팀</span>
               <span className="cp-tag green">2025.09</span>
-              <span className="cp-tag red">48시간 해커톤</span>
+              <span className="cp-tag red">⚡ 돌발 역할 확장</span>
             </div>
           </div>
         </div>
@@ -807,9 +807,9 @@ export default function CombinedProjects() {
                 <p className="cp-lede">AI 상담사 '그루'와 함께하는 자기성장·멘탈헬스 앱</p>
                 <dl className="cp-facts">
                   <div><dt>핵심</dt><dd>AI 상담사 '그루' · 위험 상황 대응 플로우</dd></div>
-                  <div><dt>역할</dt><dd>팀장 · 아이디어 기획 · 사용자 플로우 설계 · 프로토타입</dd></div>
+                  <div><dt>역할</dt><dd>팀장 · 서비스 기획 · 사용자 플로우 설계</dd></div>
                   <div><dt>이슈</dt><dd>해커톤 2일 차 프론트엔드 담당자 이탈</dd></div>
-                  <div><dt>대응</dt><dd>미리 쓴 플로우 표를 기준으로 팀이 화면 완성 → 발표 완료</dd></div>
+                  <div><dt>대응</dt><dd>미리 쓴 플로우 표를 가이드로 화면 완성 → 발표 완료</dd></div>
                 </dl>
                 <div className="cp-prob-list">
                   <div className="cp-prob-item">
@@ -877,7 +877,7 @@ export default function CombinedProjects() {
                   <li><span>이후 사용 패턴 확인 <em>· 지나치지 않게</em></span></li>
                 </ol>
                 <div className="pl-decision">
-                  <b>결과</b>이 플로우 표가 프론트 공백 때 팀이 화면을 이어 만드는 기준으로 활용
+                  <b>결과</b>이 플로우 표가 프론트 공백 때 직접 화면을 만드는 가이드로 활용
                 </div>
               </div>
             </div>
@@ -921,8 +921,8 @@ export default function CombinedProjects() {
                   <div className="cp-tl-connector"></div>
                 </div>
                 <div className="cp-tl-body">
-                  <h4>대응: 기획 문서를 기준으로 이어가기</h4>
-                  <p>플로우 표와 프로토타입을<br />팀의 작업 기준으로 활용</p>
+                  <h4>결정: 내가 직접 한다</h4>
+                  <p>기획 문서 기반 직접 구현 결정<br />React 화면 개발 착수</p>
                 </div>
               </div>
               <div className="cp-tl-event">
@@ -932,8 +932,8 @@ export default function CombinedProjects() {
                   <div className="cp-tl-connector"></div>
                 </div>
                 <div className="cp-tl-body">
-                  <h4>범위를 줄여 데모 완성</h4>
-                  <p>핵심 기능만 남겨<br />데모데이 서비스 완성·발표</p>
+                  <h4>기획 + 프론트엔드 동시에 완성</h4>
+                  <p>데모데이 서비스 완성·발표<br />기획부터 화면까지 end-to-end 경험</p>
                 </div>
               </div>
             </div>
@@ -945,21 +945,21 @@ export default function CombinedProjects() {
           <div className="cs-wrap">
             <div className="cp-section-head">
               <div className="cp-label">How I Responded</div>
-              <h3>미리 써 둔 플로우 표가 팀의 기준이 됐습니다</h3>
+              <h3>미리 써 둔 플로우 표로 화면을 만들었습니다</h3>
             </div>
             <div className="cp-steps">
               <div className="cp-step">
                 <div className="cp-step-num">01</div>
                 <div>
-                  <h4>프로토타입과 플로우 표 작성</h4>
-                  <p>화면별 사용자 행동과 시스템 반응을 표로 정리<br />담당자가 빠진 뒤에도 같은 기준으로 작업</p>
+                  <h4>기획 문서 → 화면 구현</h4>
+                  <p>미리 쓴 사용자 플로우·기능 정의를 그대로 코드로 구현<br />명확한 기획 → 빠른 구현 방향 설정</p>
                 </div>
               </div>
               <div className="cp-step">
                 <div className="cp-step-num">02</div>
                 <div>
-                  <h4>AI가 혼자 답하지 않는 상황 설계</h4>
-                  <p>위험 키워드 감지 시 전문 상담을 안내하는 흐름 설계<br />강제하지 않고 사용자가 선택</p>
+                  <h4>백엔드 팀과 API 연동 협업</h4>
+                  <p>화면 개발과 동시에 백엔드와 API 스펙·데이터 흐름 조율<br />기획 ↔ 개발 사이 통역 역할</p>
                 </div>
               </div>
               <div className="cp-step">
@@ -997,7 +997,7 @@ export default function CombinedProjects() {
         <div className="cs-band navy role-band">
           <div className="cs-wrap">
             <div className="cp-section-head">
-              <div className="cp-label">My Role · Planning</div>
+              <div className="cp-label">My Role · Adaptability</div>
               <h3>제가 맡은 일</h3>
             </div>
             <div className="cp-role-grid">
@@ -1007,14 +1007,14 @@ export default function CombinedProjects() {
                 <p>사용자 니즈 분석 → 핵심 기능 정의 → 플로우 설계</p>
               </div>
               <div className="cp-role-card">
-                <div className="cp-role-num">02 Prototype</div>
-                <h4>프로토타입 제작</h4>
-                <p>주요 화면 프로토타입 제작<br />화면 개발은 팀원이 담당</p>
+                <div className="cp-role-num">02 Execution</div>
+                <h4>프론트엔드 화면 개발</h4>
+                <p>기획 문서 기반 React 화면 구현<br />백엔드 팀과 API 연동 조율</p>
               </div>
               <div className="cp-role-card">
-                <div className="cp-role-num">03 Scope</div>
-                <h4>범위 조정 · 팀 운영</h4>
-                <p>48시간 일정에 맞춰 기능 범위 축소<br />팀이 같은 기준으로 작업하도록 조율</p>
+                <div className="cp-role-num">03 Growth</div>
+                <h4>End-to-end PM 역량 확인</h4>
+                <p>기획부터 개발까지 전 과정 경험<br />개발을 이해하는 기획의 필요성 체득</p>
               </div>
             </div>
           </div>
