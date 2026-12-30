@@ -156,8 +156,8 @@ const PROJECTS_DATA = [
     title: "GrowMe — 자기성장 멘탈헬스 앱",
     category: "app",
     period: "2025.09 – 2025.09",
-    role: "기획 파트 · 프론트엔드 담당",
-    summary: "자기성장 과정에서 지속적인 동기부여와 멘탈 관리를 도와주는 앱. 기획자로 합류했으나 프론트엔드 이탈로 화면 개발까지 주도",
+    role: "팀장 · 아이디어 기획 · 프로토타입",
+    summary: "자기성장 과정에서 지속적인 동기부여와 멘탈 관리를 도와주는 앱. 팀장으로 아이디어 기획과 프로토타입 제작을 담당",
     images: [
       "/portfolio/images/growme.webp",
       "/portfolio/images/growme2.png",
@@ -170,7 +170,7 @@ const PROJECTS_DATA = [
       { label: "발표 자료", url: "https://www.figma.com/slides/H8YGSeuFCOvnGazcpXvzPJ/31-%EA%B7%B8%EB%A1%9C%EC%9A%B0%EB%AF%B8-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C?node-id=0-1&p=f" },
     ],
     tags: ["React", "Spring Boot", "Figma", "구름톤 유니브 해커톤"],
-    background: "자기성장 과정에서 지속적인 동기부여와 멘탈 관리가 어렵다는 문제를 정의하고, 작은 성장을 기록하고 응원받을 수 있는 앱을 기획했습니다. 해커톤 시작 2일 만에 프론트엔드 담당자와 연락이 두절되어 기획과 프론트엔드를 동시에 맡게 됐습니다.",
+    background: "자기성장 과정에서 지속적인 동기부여와 멘탈 관리가 어렵다는 문제를 정의하고, 작은 성장을 기록하고 응원받을 수 있는 앱을 기획했습니다. 48시간 해커톤에서 팀장으로 아이디어 기획과 프로토타입 제작을 맡았습니다.",
     features: [
       { name: "기분 기록", desc: "매일 기분을 선택해 감정 상태를 기록" },
       { name: "식물 성장 시스템", desc: "꾸준히 기록할수록 나만의 식물이 성장하는 게이미피케이션 요소" },
@@ -179,18 +179,18 @@ const PROJECTS_DATA = [
     ],
     myRole: [
       "서비스 기획 및 사용자 플로우 설계",
-      "프론트엔드 담당자 이탈로 화면 구성부터 전담하는 프론트 개발 맡음",
-      "기획 문서를 기반으로 직접 화면 구현",
-      "백엔드 팀원들과 API 연동 및 데이터 흐름 조율",
+      "주요 화면 프로토타입 제작",
+      "화면별 사용자 행동과 시스템 반응을 표로 정리",
+      "48시간 일정에 맞춘 기능 범위 조정",
     ],
     challenge: {
-      problem: "해커톤 시작 2일 만에 프론트엔드 담당자와 연락이 두절되어 기획과 프론트엔드를 동시에 담당해야 하는 상황 발생",
-      solution: "기획 문서를 기반으로 직접 화면을 구현하고, 백엔드 팀원들과 API 연동 및 데이터 흐름을 조율하며 주도적으로 대응",
+      problem: "해커톤 도중 프론트엔드 담당자와 연락이 두절되어 화면 개발이 멈출 수 있는 상황 발생",
+      solution: "미리 만든 프로토타입과 화면별 플로우 표를 팀의 작업 기준으로 삼고, 기능 범위를 줄여 대응",
       result: "기획 단계에서 기술 구현 난이도를 사전에 검토하는 것의 중요성을 배움",
     },
     achievements: [
-      "돌발 상황에서 역할을 유연하게 확장하고 주도적으로 대응하는 실행력 확보",
-      "처음으로 화면 구성부터 end-to-end 프론트엔드 개발 경험",
+      "담당자 공백에도 기획 문서를 기준으로 데모 완성",
+      "제한된 시간에 맞춰 핵심 기능만 남기는 범위 조정 경험",
       "기획자가 개발을 이해하는 것의 중요성 체감",
     ],
     featured: false,
@@ -203,7 +203,7 @@ const SKILLS_DATA = [
   { id: 3, category: "데이터 & 분석", items: ["SQL", "Python (pandas, matplotlib, Seaborn)", "ERD 설계", "ADsP 취득 (2026.06)"], note: "데이터 구조를 이해하고 숫자로 근거를 찾는 연습 중" },
   { id: 4, category: "Backend", items: ["Java", "Spring Boot", "JPA", "REST API"], note: "iCatch 백엔드 개발 · DB 설계 담당" },
   { id: 5, category: "Database", items: ["MySQL", "Oracle", "MongoDB"] },
-  { id: 6, category: "Frontend", items: ["React", "Redux Toolkit", "HTML/CSS", "JavaScript"], note: "GrowMe 해커톤에서 화면 직접 구현" },
+  { id: 6, category: "Frontend", items: ["React", "Redux Toolkit", "HTML/CSS", "JavaScript"] },
   { id: 7, category: "DevOps & Tools", items: ["Git/GitHub", "Docker", "AWS (EC2, RDS)", "Linux"] },
 ];
 
@@ -217,7 +217,7 @@ const TIMELINE_DATA = [
       "매주 강의 수강 및 스터디 진행",
       "역기획 케이스 스터디로 서비스 맵 정리",
       "Farm2you — 팀장: 1학년·경험자 혼합 팀에 난이도별 역할 분배, 팀 대표 발표",
-      "GrowMe — 팀장: AI 상담 기능 기획, 프론트엔드 공백 시 화면 구현까지 담당 (해커톤)",
+      "GrowMe — 팀장: 아이디어·AI 상담 기능 기획, 프로토타입 제작 (해커톤)",
     ],
     type: "activity",
   },

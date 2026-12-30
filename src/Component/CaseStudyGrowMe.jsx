@@ -27,23 +27,23 @@ export default function CaseStudyGrowMe() {
         <div className="cs-wrap">
           <span className="cs-overline">자기성장 멘탈헬스 앱 · 구름톤 유니브 해커톤</span>
           <h1>
-            기획자로 시작해<br />
-            <em>프론트까지</em> 완성했습니다
+            제가 만든 기획 문서가<br />
+            <em>팀의 작업 기준</em>이 됐습니다
           </h1>
           <div className="cs-hero-row">
             <p className="cs-lede">
-              해커톤 2일 차, 프론트엔드 담당자가 이탈했습니다.
-              기획자로 합류했지만 기획 문서를 들고 직접 화면을 구현했습니다.
-              계획 밖의 역할 확장이 가장 큰 성장이 됐습니다.
+              해커톤 도중 화면 담당자와 연락이 끊겼습니다.
+              제가 만든 프로토타입과 화면별 플로우 표가
+              팀이 화면을 완성하는 기준이 됐습니다.
               <span className="cs-en-note">
-                GrowMe — a mental wellness app built under unexpected role expansion.
+                GrowMe — a mental wellness app planned and prototyped in a 48-hour hackathon.
               </span>
             </p>
             <div className="cs-chips">
-              <span className="cs-tag navy">기획 · 프론트엔드 (돌발 겸임)</span>
+              <span className="cs-tag navy">팀장 · 아이디어 기획 · 프로토타입</span>
               <span className="cs-tag">5인 팀</span>
               <span className="cs-tag green">2025.09</span>
-              <span className="cs-tag gm-crisis-chip">⚡ 돌발 역할 확장</span>
+              <span className="cs-tag gm-crisis-chip">48시간 해커톤</span>
             </div>
           </div>
           <div className="cs-hero-img">
@@ -119,8 +119,8 @@ export default function CaseStudyGrowMe() {
               </div>
               <div className="gm-event-dot gm-dot-action"></div>
               <div className="gm-event-body">
-                <h4>결정: 내가 직접 한다</h4>
-                <p>기획 문서를 기반으로 직접 화면을 구현하기로 결정. React로 화면 개발을 시작했습니다.</p>
+                <h4>대응: 기획 문서를 기준으로 이어가기</h4>
+                <p>화면마다 사용자 행동과 시스템 반응을 정리해 둔 표와 프로토타입을 팀의 작업 기준으로 삼았습니다.</p>
               </div>
             </div>
             <div className="gm-event">
@@ -129,8 +129,8 @@ export default function CaseStudyGrowMe() {
               </div>
               <div className="gm-event-dot gm-dot-success"></div>
               <div className="gm-event-body">
-                <h4>기획 + 프론트엔드 동시에 완성</h4>
-                <p>데모데이까지 서비스를 완성해 발표. 기획자가 직접 화면을 만드는 end-to-end 경험을 했습니다.</p>
+                <h4>범위를 줄여 데모 완성</h4>
+                <p>식물 성장은 6단계에서 4단계로, 요일별 퀴즈 7종은 하루 미션 1개로 줄여 제한된 시간 안에 완성하고 발표했습니다.</p>
               </div>
             </div>
           </div>
@@ -143,22 +143,22 @@ export default function CaseStudyGrowMe() {
           <div className="cs-bighead">
             <div className="cs-label">How I Responded</div>
             <h2>기획 문서가 개발 가이드가 됐습니다</h2>
-            <p className="cs-en-sub">Turning planning artifacts into implementation</p>
+            <p className="cs-en-sub">Planning artifacts that kept the team moving</p>
           </div>
 
           <div className="gm-response-list">
             <div className="gm-response-item">
               <div className="gm-resp-num">01</div>
               <div className="gm-resp-body">
-                <h4>기획 문서 → 화면 구현</h4>
-                <p>사전에 작성한 사용자 플로우와 기능 정의를 그대로 코드로 옮겼습니다. 기획이 명확했기 때문에 구현 방향을 빠르게 잡을 수 있었습니다.</p>
+                <h4>프로토타입과 플로우 표 작성</h4>
+                <p>화면 모양뿐 아니라 사용자가 누르면 무엇이 일어나는지까지 표로 정리했습니다. 덕분에 담당자가 빠진 뒤에도 팀이 같은 기준으로 화면을 이어서 만들 수 있었습니다.</p>
               </div>
             </div>
             <div className="gm-response-item">
               <div className="gm-resp-num">02</div>
               <div className="gm-resp-body">
-                <h4>백엔드 팀과 API 연동 협업</h4>
-                <p>화면을 만들면서 동시에 백엔드 팀원들과 API 스펙을 맞추고 데이터 흐름을 조율했습니다. 기획자와 개발자 사이에서 언어를 통역하는 역할을 했습니다.</p>
+                <h4>AI가 혼자 답하지 않는 상황 설계</h4>
+                <p>대화에서 위험 단어가 나오면 AI가 혼자 답하지 않고 전문 상담을 안내하도록 흐름을 설계했습니다. 상담을 강요하지 않고, 사용자가 선택할 수 있게 했습니다.</p>
               </div>
             </div>
             <div className="gm-response-item">
@@ -185,12 +185,12 @@ export default function CaseStudyGrowMe() {
             <div className="gm-reflection-card">
               <div className="gm-ref-icon">🔁</div>
               <h4>기획과 개발은 연결되어 있다</h4>
-              <p>직접 구현해보며 기획 의도가 코드로 어떻게 표현되는지 체감했습니다. 기획자가 개발을 이해할수록 더 나은 기획을 할 수 있습니다.</p>
+              <p>화면별 동작까지 적어 둔 문서는 만드는 사람이 바뀌어도 기준이 됐습니다. 기획서는 개발에 바로 쓸 수 있어야 한다는 것을 배웠습니다.</p>
             </div>
             <div className="gm-reflection-card">
               <div className="gm-ref-icon">⚡</div>
-              <h4>돌발 상황은 가장 빠른 성장의 기회</h4>
-              <p>편안한 역할 안에 있었다면 프론트엔드를 직접 할 기회가 없었을 것입니다. 위기가 오히려 역량의 경계를 넓혔습니다.</p>
+              <h4>줄이는 것도 기획이다</h4>
+              <p>시간이 부족할 때는 기능을 더하기보다, 꼭 필요한 것만 남기는 결정이 서비스를 완성하게 했습니다.</p>
             </div>
             <div className="gm-reflection-card">
               <div className="gm-ref-icon">📐</div>
@@ -225,17 +225,17 @@ export default function CaseStudyGrowMe() {
       {/* ── My Role ── */}
       <section className="cs-band navy cs-role-section">
         <div className="cs-wrap">
-          <div className="cs-label" style={{ color: 'var(--cs-blue)' }}>My Role · Adaptability</div>
-          <h2>계획 밖의 역할까지 맡아, 끝까지 책임졌습니다</h2>
-          <p className="cs-en-sub">Planning, pivoting, and shipping — all in one hackathon.</p>
+          <div className="cs-label" style={{ color: 'var(--cs-blue)' }}>My Role · Planning</div>
+          <h2>기획부터 프로토타입까지 맡았습니다</h2>
+          <p className="cs-en-sub">Planning and prototyping in one hackathon.</p>
           <div className="cs-role-flow">
             <span className="cs-rf">서비스 기획</span>
             <span className="cs-ar">→</span>
-            <span className="cs-rf">돌발 역할 확장</span>
+            <span className="cs-rf">프로토타입</span>
             <span className="cs-ar">→</span>
-            <span className="cs-rf">프론트 개발</span>
+            <span className="cs-rf">범위 조정</span>
             <span className="cs-ar">→</span>
-            <span className="cs-rf">API 협업 완성</span>
+            <span className="cs-rf">데모 발표</span>
           </div>
           <div className="cs-role-grid">
             <div className="cs-rc">
@@ -244,14 +244,14 @@ export default function CaseStudyGrowMe() {
               <p>사용자 니즈 분석부터 핵심 기능 정의, 사용자 플로우 설계까지 기획 전반을 담당했습니다.</p>
             </div>
             <div className="cs-rc">
-              <div className="cs-rn">02 Execution</div>
-              <h4>프론트엔드 화면 개발</h4>
-              <p>기획 문서를 기반으로 React 화면을 직접 구현하고, 백엔드 팀과 API 연동을 조율했습니다.</p>
+              <div className="cs-rn">02 Prototype</div>
+              <h4>프로토타입 제작</h4>
+              <p>주요 화면의 프로토타입을 만들고, 화면별 사용자 행동과 시스템 반응을 표로 정리했습니다. 화면 개발은 팀원이 맡았습니다.</p>
             </div>
             <div className="cs-rc">
-              <div className="cs-rn">03 Growth</div>
-              <h4>End-to-end PM 역량 확인</h4>
-              <p>기획에서 개발까지 전 과정을 경험하며 기획자가 개발을 이해해야 하는 이유를 직접 체득했습니다.</p>
+              <div className="cs-rn">03 Scope</div>
+              <h4>범위 조정 · 팀 운영</h4>
+              <p>팀장으로서 48시간 안에 끝낼 수 있도록 기능 범위를 줄이고, 팀이 같은 기준으로 작업하게 했습니다.</p>
             </div>
           </div>
         </div>
